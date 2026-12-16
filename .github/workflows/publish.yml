@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           cache: 'yarn'
-          node-version: '22.x'
+          node-version-file: '.tool-versions'
       - name: Install dependencies and build 🔧
         run: yarn install --immutable
       - name: Install semantic-release extra plugins
