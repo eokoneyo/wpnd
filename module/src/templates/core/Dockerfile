@@ -1,7 +1,7 @@
 # only supported value is "inlinemount"
 ARG build_type
 
-FROM wordpress:6.5.3-php8.1-apache AS base
+FROM wordpress:7.2.0-php8.2-apache AS base
 
 COPY custom.ini* $PHP_INI_DIR/conf.d/
 

@@ -3,8 +3,8 @@ const pkg = require('./package.json');
 /** @type {import('jest').Config} */
 const config = {
   displayName: pkg.name,
-  rootDir: "src",
-  testMatch: ["**/__tests__/**/*.?(c)[jt]s", "**/?(*.)+(spec|test).?(c)[jt]s"],
+  rootDir: 'src',
+  testMatch: ['**/__tests__/**/*.?(c)[jt]s', '**/?(*.)+(spec|test).?(c)[jt]s'],
   transform: {},
   testPathIgnorePatterns: [
     '<rootDir>/__tests__/setup.cjs',
@@ -15,4 +15,4 @@ const config = {
   setupFilesAfterEnv: ['<rootDir>/__tests__/setup.cjs'],
 };
 
-module.exports = config
+module.exports = config;

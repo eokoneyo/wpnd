@@ -3,10 +3,7 @@
     {
       "type": "composer",
       "url": "https://wpackagist.org",
-      "only": [
-        "wpackagist-plugin/*",
-        "wpackagist-theme/*"
-      ]
+      "only": ["wpackagist-plugin/*", "wpackagist-theme/*"]
     }
   ],
   "require": {},
@@ -15,9 +12,7 @@
       "/usr/src/wordpress/wp-content/plugins/{$name}/": [
         "type:wordpress-plugin"
       ],
-      "/usr/src/wordpress/wp-content/themes/{$name}/": [
-        "type:wordpress-theme"
-      ]
+      "/usr/src/wordpress/wp-content/themes/{$name}/": ["type:wordpress-theme"]
     }
   },
   "config": {

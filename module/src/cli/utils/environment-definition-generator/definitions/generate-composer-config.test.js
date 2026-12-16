@@ -1,4 +1,4 @@
-import { jest, describe, it, expect } from '@jest/globals';
+import { describe, expect, it, jest } from '@jest/globals';
 
 const mockWriteJsonFile = jest.fn(() => Promise.resolve());
 jest.unstable_mockModule('write-json-file', () => ({

@@ -7,8 +7,10 @@ root = true
 [*]
 end_of_line = lf
 insert_final_newline = true
+max_line_length = 120
 
-# Indentation override for all JS under lib directory
-[*.{js, json}]
+# Indentation override for all JS and JS adjacent files
+[*.{cjs,mjs,js,json}]
 indent_style = space
 indent_size = 2
+tab_width = 2

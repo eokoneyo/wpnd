@@ -1,4 +1,4 @@
-import { jest, describe, it, expect, afterEach } from '@jest/globals';
+import { afterEach, describe, expect, it, jest } from '@jest/globals';
 
 jest.unstable_mockModule(
   '../../../utils/environment-definition-generator/definitions/provision-container-definition.js',

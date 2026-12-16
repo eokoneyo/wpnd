@@ -1,4 +1,4 @@
-import { jest, describe, it, expect, afterEach } from '@jest/globals';
+import { afterEach, describe, expect, it, jest } from '@jest/globals';
 
 const mockDestroyDockerRunner = jest.fn();
 jest.unstable_mockModule('./runner/destroy-docker-runner.js', () => ({

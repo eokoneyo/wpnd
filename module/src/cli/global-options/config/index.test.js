@@ -1,11 +1,10 @@
-import * as fs from 'fs';
+import * as fs from 'node:fs';
 import path from 'node:path';
-
+import { beforeAll, describe, expect, it, jest } from '@jest/globals';
+import { InvalidArgumentError } from 'commander';
+import { patchFs } from 'fs-monkey';
 import { Volume } from 'memfs';
 import { ufs } from 'unionfs';
-import { patchFs } from 'fs-monkey';
-import { InvalidArgumentError } from 'commander';
-import { jest, expect, it, describe, beforeAll } from '@jest/globals';
 
 import { resolveConfigValue } from './index.js';
 
