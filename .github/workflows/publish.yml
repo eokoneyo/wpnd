@@ -28,11 +28,13 @@ jobs:
         run: yarn install --immutable
       - name: Verify provenance attestations and registry signatures for installed dependencies
         run: npm audit signatures
-      - name: Install semantic-release extra plugins
-        run: yarn add @semantic-release/changelog@6.0.3 @semantic-release/git@10.0.1 --dev
       - name: Release
         working-directory: module
-        run: yarn dlx semantic-release
+        run: | 
+          yarn dlx -p semantic-release@26.0.1 \
+            -p @semantic-release/changelog@8.0.0 \
+            -p @semantic-release/git@12.0.0 \
+            semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
