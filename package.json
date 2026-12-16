@@ -14,8 +14,8 @@
     "test:container": "container-structure-test test --config config-cst.yaml --image $(grep name ./playground/wpnd.config.json | cut -d'\"' -f4)-wordpress"
   },
   "devDependencies": {
-    "@commitlint/cli": "^17.0.2",
-    "@commitlint/config-conventional": "^17.0.2",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@cspell/eslint-plugin": "^8.8.1",
     "eslint": "^8.2.0",
     "eslint-config-airbnb-base": "15.0.0",
