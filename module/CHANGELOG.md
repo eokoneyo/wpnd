@@ -6,6 +6,14 @@
 * update default wordpress version to latest ([ceeb99f](https://github.com/eokoneyo/wpnd/commit/ceeb99f69adce5eeed0cc17c6c9be4a0417d8d44))
 * update module dependencies ([3a3fd33](https://github.com/eokoneyo/wpnd/commit/3a3fd332ae709782afa175bd9948f0fc07d18810))
 
+## [0.8.7](https://github.com/eokoneyo/wpnd/compare/v0.8.6...v0.8.7) (2026-12-16)
+
+### Bug Fixes
+
+* set resolution for tar to 8.1.8 ([e17a13b](https://github.com/eokoneyo/wpnd/commit/e17a13b50cf7378cb1e023ea018acebc4ee3916c))
+* update default wordpress version to latest ([ceeb99f](https://github.com/eokoneyo/wpnd/commit/ceeb99f69adce5eeed0cc17c6c9be4a0417d8d44))
+* update module dependencies ([3a3fd33](https://github.com/eokoneyo/wpnd/commit/3a3fd332ae709782afa175bd9948f0fc07d18810))
+
 ## [0.8.6](https://github.com/eokoneyo/wpnd/compare/v0.8.5...v0.8.6) (2025-01-14)
 
 
