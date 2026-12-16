@@ -1,8 +1,7 @@
-import { createRequire } from 'module';
-
-import { Listr } from 'listr2';
+import { createRequire } from 'node:module';
 import { Command, Option } from 'commander';
 import { execa } from 'execa';
+import { Listr } from 'listr2';
 
 import startActionHandler from './action/index.js';
 

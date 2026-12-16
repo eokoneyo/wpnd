@@ -1,10 +1,9 @@
-import path from 'path';
-import { createRequire } from 'module';
-import fs, { constants as FSConstants } from 'fs';
-
+import fs, { constants as FSConstants } from 'node:fs';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { InvalidArgumentError, Option } from 'commander';
 import merge from 'lodash.merge';
 import { validate } from 'schema-utils';
-import { Option, InvalidArgumentError } from 'commander';
 
 const requireFn = createRequire(import.meta.url);
 

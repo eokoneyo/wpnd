@@ -1,49 +1,49 @@
 {
-	"name": "wpnd",
-	"version": "0.0.0-semantic-release",
-	"main": "index.js",
-	"type": "module",
-	"author": "Eyo Okon Eyo <maziey93@gmail.com>",
-	"repository": {
-		"url": "https://github.com/eokoneyo/wpnd"
-	},
-	"license": "MIT",
-	"bin": "src/bin/index.js",
-	"scripts": {
-		"test:unit": "yarn node --experimental-vm-modules $(yarn bin jest) --config jest.config.cjs --detectOpenHandles",
-		"lint": "biome check --no-errors-on-unmatched --files-ignore-unknown=true $(dirname \"$npm_package_json\")",
-		"lint:fix": "biome check --write --unsafe --no-errors-on-unmatched $(dirname \"$npm_package_json\")"
-	},
-	"publishConfig": {
-		"access": "public"
-	},
-	"engines": {
-		"node": ">= 18"
-	},
-	"keywords": [
-		"wordpress",
-		"cli",
-		"wpnd"
-	],
-	"devDependencies": {
-		"@jest/globals": "^29.7.0",
-		"fs-monkey": "^1.1.0",
-		"jest": "^30.5.2",
-		"jest-fail-on-console": "^3.3.4",
-		"memfs": "^3.5.3",
-		"unionfs": "^4.6.0"
-	},
-	"dependencies": {
-		"chalk": "6.0.1",
-		"commander": "^15.1.0",
-		"cpy": "^13.2.3",
-		"execa": "^10.2.1",
-		"listr2": "^12.1.0",
-		"lodash.merge": "^4.6.2",
-		"p-retry": "^9.0.0",
-		"random-words": "^2.0.1",
-		"schema-utils": "^4.8.7",
-		"which": "^7.0.0",
-		"write-json-file": "^7.0.0"
-	}
+  "name": "wpnd",
+  "version": "0.0.0-semantic-release",
+  "main": "index.js",
+  "type": "module",
+  "author": "Eyo Okon Eyo <maziey93@gmail.com>",
+  "repository": {
+    "url": "https://github.com/eokoneyo/wpnd"
+  },
+  "license": "MIT",
+  "bin": "src/bin/index.js",
+  "scripts": {
+    "test:unit": "yarn node --experimental-vm-modules $(yarn bin jest) --config jest.config.cjs --detectOpenHandles",
+    "lint": "biome check --no-errors-on-unmatched --files-ignore-unknown=true $(dirname \"$npm_package_json\")",
+    "lint:fix": "biome check --write --unsafe --no-errors-on-unmatched $(dirname \"$npm_package_json\")"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">= 18"
+  },
+  "keywords": [
+    "wordpress",
+    "cli",
+    "wpnd"
+  ],
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "fs-monkey": "^1.1.0",
+    "jest": "^30.5.2",
+    "jest-fail-on-console": "^3.3.4",
+    "memfs": "^3.5.3",
+    "unionfs": "^4.6.0"
+  },
+  "dependencies": {
+    "chalk": "6.0.1",
+    "commander": "^15.1.0",
+    "cpy": "^13.2.3",
+    "execa": "^10.2.1",
+    "listr2": "^12.1.0",
+    "lodash.merge": "^4.6.2",
+    "p-retry": "^9.0.0",
+    "random-words": "^2.0.1",
+    "schema-utils": "^4.8.7",
+    "which": "^7.0.0",
+    "write-json-file": "^7.0.0"
+  }
 }

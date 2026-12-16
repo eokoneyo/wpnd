@@ -1,8 +1,8 @@
 {
-  "root": false,
-  "extends": "//",
-  "files": {
-    "includes":  ["**"]
-  },
-  "overrides": []
+	"root": false,
+	"extends": "//",
+	"files": {
+		"includes": ["**", "!CHANGELOG.md", "!README.md"]
+	},
+	"overrides": []
 }

@@ -1,14 +1,12 @@
-import path from 'path';
-import { fileURLToPath } from 'url';
-import { createRequire } from 'module';
-
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import chalk from 'chalk';
 import { Command } from 'commander';
-
-import buildInitCommand from './commands/init/init.js';
-import buildStartCommand from './commands/start/start.js';
 import buildDestroyCommand from './commands/destroy/destroy.js';
+import buildInitCommand from './commands/init/init.js';
 import buildShellCommand from './commands/shell/shell.js';
+import buildStartCommand from './commands/start/start.js';
 import configOption, {
   resolveConfigValue,
 } from './global-options/config/index.js';

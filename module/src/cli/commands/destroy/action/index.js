@@ -1,5 +1,5 @@
-import destroyPodmanRunner from './runner/destroy-podman-runner.js';
 import destroyDockerRunner from './runner/destroy-docker-runner.js';
+import destroyPodmanRunner from './runner/destroy-podman-runner.js';
 
 /**
  * @this {import('commander').Command}
