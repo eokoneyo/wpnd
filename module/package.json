@@ -30,7 +30,7 @@
     "fs-monkey": "^1.1.0",
     "jest": "^30.5.2",
     "jest-fail-on-console": "^3.3.4",
-    "memfs": "^3.5.3",
+    "memfs": "^4.80.1",
     "unionfs": "^4.6.0"
   },
   "dependencies": {
